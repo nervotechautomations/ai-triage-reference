@@ -1,0 +1,14 @@
+{
+  "name": "ai-triage-reference",
+  "version": "1.0.0",
+  "description": "A reference implementation of AI support triage with a human-review gate and fail-safe error handling.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "demo": "node examples/demo.js",
+    "live": "node examples/run-live.js"
+  },
+  "keywords": ["llm", "triage", "prompt-caching", "structured-output", "fail-safe"],
+  "license": "MIT"
+}
